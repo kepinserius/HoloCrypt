@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "backend/holocrypt_api",
+    "crypto",
+    "zkp"
+]
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

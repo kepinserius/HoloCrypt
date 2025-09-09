@@ -1,0 +1,14 @@
+[package]
+name = "holocrypt_zkp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ark-ec = "0.4"
+ark-ff = "0.4"
+ark-poly = "0.4"
+ark-serialize = "0.4"
+ark-std = "0.4"
+ark-bls12-381 = "0.4"
+
+[dev-dependencies]

@@ -1,0 +1,17 @@
+[package]
+name = "holocrypt_crypto"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aes = "0.8"
+chacha20 = "0.9"
+rsa = "0.9"
+ed25519-dalek = "2.0"
+sha2 = "0.10"
+rand = "0.8"
+
+[dev-dependencies]
+ark-std = "0.4"
+ark-ec = "0.4"
+ark-bls12-381 = "0.4"

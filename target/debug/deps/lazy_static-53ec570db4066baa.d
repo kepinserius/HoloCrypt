@@ -1,0 +1,8 @@
+/home/kepinserius/Documents/BLOCKCHAIN/holocrypt/target/debug/deps/liblazy_static-53ec570db4066baa.rmeta: /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/src/lib.rs /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/src/core_lazy.rs
+
+/home/kepinserius/Documents/BLOCKCHAIN/holocrypt/target/debug/deps/liblazy_static-53ec570db4066baa.rlib: /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/src/lib.rs /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/src/core_lazy.rs
+
+/home/kepinserius/Documents/BLOCKCHAIN/holocrypt/target/debug/deps/lazy_static-53ec570db4066baa.d: /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/src/lib.rs /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/src/core_lazy.rs
+
+/home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/src/lib.rs:
+/home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lazy_static-1.5.0/src/core_lazy.rs:

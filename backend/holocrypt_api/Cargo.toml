@@ -1,0 +1,24 @@
+[package]
+name = "holocrypt_api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rocket = { version = "0.5", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "uuid", "chrono", "migrate"] }
+uuid = { version = "1.0", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "1.0"
+bcrypt = "0.15"
+jsonwebtoken = "9.3.1"
+holocrypt_crypto = { path = "../../crypto" }
+holocrypt_zkp = { path = "../../zkp" }
+base64 = "0.21"
+rand = "0.8"
+log = "0.4"
+env_logger = "0.10"
+
+[dev-dependencies]

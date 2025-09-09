@@ -1,0 +1,8 @@
+/home/kepinserius/Documents/BLOCKCHAIN/holocrypt/target/debug/deps/libpercent_encoding-f7069383c95eb1e1.rmeta: /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/percent-encoding-2.3.2/src/lib.rs /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/percent-encoding-2.3.2/src/ascii_set.rs
+
+/home/kepinserius/Documents/BLOCKCHAIN/holocrypt/target/debug/deps/libpercent_encoding-f7069383c95eb1e1.rlib: /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/percent-encoding-2.3.2/src/lib.rs /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/percent-encoding-2.3.2/src/ascii_set.rs
+
+/home/kepinserius/Documents/BLOCKCHAIN/holocrypt/target/debug/deps/percent_encoding-f7069383c95eb1e1.d: /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/percent-encoding-2.3.2/src/lib.rs /home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/percent-encoding-2.3.2/src/ascii_set.rs
+
+/home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/percent-encoding-2.3.2/src/lib.rs:
+/home/kepinserius/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/percent-encoding-2.3.2/src/ascii_set.rs:
